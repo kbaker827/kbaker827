@@ -117,8 +117,8 @@ By night I build things that probably didn't need building but are a lot more fu
   <a href="https://github.com/kbaker827/Remove-StaleProfiles">
     <img src="assets/pin-Remove-StaleProfiles.svg" alt="Remove-StaleProfiles"/>
   </a>
-  <a href="https://github.com/kbaker827/RokidAPKs-iOS">
-    <img src="assets/pin-RokidAPKs-iOS.svg" alt="RokidAPKs-iOS"/>
+  <a href="https://github.com/kbaker827/DellWarrantyScanner">
+    <img src="assets/pin-DellWarrantyScanner.svg" alt="DellWarrantyScanner"/>
   </a>
 </div>
 <!-- PINNED:END -->
