@@ -4,7 +4,7 @@ Custom integrations, dashboards and smart-glasses companions I've built around H
 
 | Project | Type | Description | Latest release | ⭐ |
 |---|---|---|---|---|
-| [ha-snapmaker-u1](https://github.com/kbaker827/ha-snapmaker-u1) | 🧩 Integration | Home Assistant custom integration for Snapmaker U1 3D printer -- real-time print monitoring and control | [v1.28.0](https://github.com/kbaker827/ha-snapmaker-u1/releases/tag/v1.28.0) (2026-12-14) | 22 |
+| [ha-snapmaker-u1](https://github.com/kbaker827/ha-snapmaker-u1) | 🧩 Integration | Home Assistant custom integration for Snapmaker U1 3D printer -- real-time print monitoring and control | [v1.30.1](https://github.com/kbaker827/ha-snapmaker-u1/releases/tag/v1.30.1) (2026-12-22) | 22 |
 | [ha-hidrate-spark-hybrid](https://github.com/kbaker827/ha-hidrate-spark-hybrid) | 🧩 Integration | Home Assistant integration for HidrateSpark smart water bottles over Bluetooth, the cloud, or both. Installable with HACS. | [v0.5.1](https://github.com/kbaker827/ha-hidrate-spark-hybrid/releases/tag/v0.5.1) (2026-12-20) | 0 |
 | [ha-sovol-sv08](https://github.com/kbaker827/ha-sovol-sv08) | 🧩 Integration | Home Assistant custom integration for the Sovol SV08 3D printer -- real-time print monitoring and control via Klipper/Moonraker | — | 0 |
 | [rokid-ha-ios](https://github.com/kbaker827/rokid-ha-ios) | 🕶️ Companion App | Home Assistant smart home control for Rokid AR glasses -- iOS companion app with voice commands | — | 0 |
@@ -12,4 +12,4 @@ Custom integrations, dashboards and smart-glasses companions I've built around H
 | [tempest-ha-dashboard](https://github.com/kbaker827/tempest-ha-dashboard) | 📊 Dashboard | WeatherFlow Tempest weather station dashboard for Home Assistant | — | 0 |
 | [voice-pe-dual-boot](https://github.com/kbaker827/voice-pe-dual-boot) | 🏠 Project | Design for dual-booting Muse gadget firmware and ESPHome on a Home Assistant Voice PE | — | 0 |
 
-<sub>Last updated 2026-12-21 · [Back to profile](README.md)</sub>
+<sub>Last updated 2026-12-22 · [Back to profile](README.md)</sub>
