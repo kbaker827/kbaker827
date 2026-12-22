@@ -19,6 +19,9 @@
   <a href="home-assistant.md">
     <img src="https://img.shields.io/badge/Home%20Assistant-Projects-41BDF5?style=for-the-badge&logo=home-assistant&logoColor=white" alt="Home Assistant projects"/>
   </a>
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 </div>
 
 ---
