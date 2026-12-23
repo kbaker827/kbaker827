@@ -111,17 +111,17 @@ By night I build things that probably didn't need building but are a lot more fu
   <a href="https://github.com/kbaker827/claude-clean-reinstall">
     <img src="assets/pin-claude-clean-reinstall.svg" alt="claude-clean-reinstall"/>
   </a>
-  <a href="https://github.com/kbaker827/rokid-lyrics-ios">
-    <img src="assets/pin-rokid-lyrics-ios.svg" alt="rokid-lyrics-ios"/>
-  </a>
   <a href="https://github.com/kbaker827/awesome-intune">
     <img src="assets/pin-awesome-intune.svg" alt="awesome-intune"/>
   </a>
-  <a href="https://github.com/kbaker827/Remove-StaleProfiles">
-    <img src="assets/pin-Remove-StaleProfiles.svg" alt="Remove-StaleProfiles"/>
+  <a href="https://github.com/kbaker827/rokid-lyrics-ios">
+    <img src="assets/pin-rokid-lyrics-ios.svg" alt="rokid-lyrics-ios"/>
   </a>
-  <a href="https://github.com/kbaker827/DellWarrantyScanner">
-    <img src="assets/pin-DellWarrantyScanner.svg" alt="DellWarrantyScanner"/>
+  <a href="https://github.com/kbaker827/eufy-robot-skill">
+    <img src="assets/pin-eufy-robot-skill.svg" alt="eufy-robot-skill"/>
+  </a>
+  <a href="https://github.com/kbaker827/kimi-coding-agent">
+    <img src="assets/pin-kimi-coding-agent.svg" alt="kimi-coding-agent"/>
   </a>
 </div>
 <!-- PINNED:END -->
