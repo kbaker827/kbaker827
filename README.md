@@ -120,8 +120,8 @@ By night I build things that probably didn't need building but are a lot more fu
   <a href="https://github.com/kbaker827/eufy-robot-skill">
     <img src="assets/pin-eufy-robot-skill.svg" alt="eufy-robot-skill"/>
   </a>
-  <a href="https://github.com/kbaker827/kimi-coding-agent">
-    <img src="assets/pin-kimi-coding-agent.svg" alt="kimi-coding-agent"/>
+  <a href="https://github.com/kbaker827/intune-hybrid-fixer">
+    <img src="assets/pin-intune-hybrid-fixer.svg" alt="intune-hybrid-fixer"/>
   </a>
 </div>
 <!-- PINNED:END -->
